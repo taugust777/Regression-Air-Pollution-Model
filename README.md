@@ -72,5 +72,13 @@ The figure above indicates that the dewpoint has the strongest correlation to th
 ## Iteration 1
 For the decision tree family, iteration 1 will be run using a manual selection of the hyperparameters.  For this iteration, the value of max_depth within the decision tree is chosen to be 4.  This yields the following decision tree:
 
+![Iteration 1 Output Tree](/Figures/Iteration1_Tree_Output.png)
+
+Of note is that the model is starting the split using the variable dewpoint, which aligns with what was seen in the EDA (that dewpoint yields the highest correlation).  Further results are shown below:
+
+
+
+The first and most noticeable feature of these results is that the model is failing to predict any PM2.5 concentration above 200 micrograms per cubic meter.  For observed values in the 400, 500, and even 600s, the model's predicted value is capped at about 200.  This indicates that the hyperparameters that were manually selected did not allow the model to create enough branches (i.e., the model was too shallow).  In addition, the mean absolute error and root mean squared error scores were rather high, and the coefficient of determination was rather low.  However, these results will serve as a good baseline for future iterations of the model.
+
 
 
