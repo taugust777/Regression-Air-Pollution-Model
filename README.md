@@ -87,4 +87,10 @@ The first and most noticeable feature of these results is that the model is fail
 ## Iteration 2
 Iteration 1 served as the baseline for the model.  In iteration 1, the hyperparameters for the model were manually selected, which resulted in the decision tree being too shallow, and the model failed to accurately predict higher concentrations.  In iteration 2, a Grid Search will be applied in order to identify the best hyperparameters for the model.  What this does is define a parameter grid that lists all combinations to test.  It then divides the training data into k folds and runs k models, scores each, and then averages them all.  It then uses the combination with the best average score and then tests on the holdout test set that hasn’t been touched yet.  The scoring for accuracy uses the negative mean squared error.  In this Grid Search, a range of 2 to 16 will be specified for the tree max depth, as well as 0 to 100 for the minimum number of leaves.  Using this, it is found that the best hyperparameters for the model are a tree max depth of 12 and a minimum leaf sample of 25.  These are utilized in the model, and the results are shown below:
 
+![Iteration 2 Score](/Figures/AP_Tree_Score_Iteration2.png)
+
+By using Grid Search to identify the best hyperparameters, there is noticeable improvement over iteration 1.  The Grid Search provided a max tree depth of 12 (compared to 4) in iteration 1, which allowed the model to isolate more specific weather combinations.  Furthermore, the model is now predicting higher concentration values (which, again, can be attributed to the hyperparameters).  There was also noticeable improvement in all three parameters.  The mean absolute error dropped (from 55.97 to 49.95) as well as the root mean squared error (from 78.54 to 78.30).  Also, the coefficient of determination showed improvement, jumping up to 0.34.  To further improve model performance (before applying any of the EDA results), a random forest can be utilized, which will combine multiple decision trees to create a stronger predictor.
+
+## Iteration 3
+
 
