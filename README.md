@@ -49,5 +49,22 @@ The goal of this machine learning activity is to create the best predictive air 
 
 Note that the date variable will not be used in the first couple of iterations.  Upon performing EDA, it is seen that the reported concentration of PM2.5 particles resembles an exponential distribution:
 
+![EDA Distribution](/Figures/EDA_Distribution.png)
+
+Furthermore, in the data itself, the “wind direction” variable was given in terms of non-numerical directions (for example, SE or NW).  This will introduce problems in the model’s performance capabilities.  The first approach to solve this problem is to assign wind direction based on degrees.  For example, a wind direction of North would be assigned 0 degrees, a wind direction of east would be assigned 90 degrees, a wind direction of south would be 180 degrees, and so on.  However, there are two problems with this paradigm.  The first is that the dataset contains wind directions labeled “CV,” which stands for calm wind conditions and therefore no wind direction is associated with it.  Under this degree-based paradigm for wind direction, there is no logical value that can be assigned to this “CV” direction.  For instance, assigning this “CV” value 0 would mean that it is the same direction as north.  The second issue is that the degree-based values complete the unit circle.  This means that north of 0 and north of 360 are identical.  This will impact the actual direction of the wind, especially when taking differences between different wind directions (if the wind direction is 359 degrees and the next direction is 1 degree, the model will think that those two values are 358 degrees apart when in reality, they are only 2 degrees apart).  To avoid having to develop some further kind of approach to get around these errors, a simpler approach is used through Boolean logic.  Upon utilizing Pandas' “get_dummies” function, all wind directions in the wind direction column can be identified and grouped into their own columns.  Then, if the wind is blowing in that direction, it gets a “1” for true, and if it is not blowing in that direction, it gets a “0” for false.  Upon applying this to the air pollution dataset, what was interesting is that only four wind directions were identified: NE, NW, SE, CV.  Examining the data further confirms this.  Therefore, four additional columns were added to the features, or x variable:
+-	Dewpoint
+-	Temperature
+-	Pressure
+-	Wind direction NE
+-	Wind direction NW
+-	Wind direction SE
+-	Wind direction CV
+-	Wind speed
+-	Snow 
+-	Rain
+
+With this resolved, Pearson correlation statistics are used to examine the correlative relationships between each feature and the target variable (PM2.5 concentration):
+
+
 
 
