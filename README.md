@@ -69,5 +69,8 @@ With this resolved, Pearson correlation statistics are used to examine the corre
 
 The figure above indicates that the dewpoint has the strongest correlation to the PM2.5 concentration, followed closely by the calm wind and SE wind directions.  Furthermore, the wind speed, NW wind direction, and temperature demonstrate strong negative correlations with respect to the PM2.5 concentration.  When running the model, both the exponential distribution and correlative features of the data itself will be taken into account.
 
+## Iteration 1
+For the decision tree family, iteration 1 will be run using a manual selection of the hyperparameters.  For this iteration, the value of max_depth within the decision tree is chosen to be 4.  This yields the following decision tree:
+
 
 
