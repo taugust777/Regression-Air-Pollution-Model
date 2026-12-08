@@ -76,9 +76,10 @@ For the decision tree family, iteration 1 will be run using a manual selection o
 
 Of note is that the model is starting the split using the variable dewpoint, which aligns with what was seen in the EDA (that dewpoint yields the highest correlation).  Further results are shown below:
 
-
+![Iteration 1 Score](/Figures/AP_Tree_Score_Iteration1.png)
 
 The first and most noticeable feature of these results is that the model is failing to predict any PM2.5 concentration above 200 micrograms per cubic meter.  For observed values in the 400, 500, and even 600s, the model's predicted value is capped at about 200.  This indicates that the hyperparameters that were manually selected did not allow the model to create enough branches (i.e., the model was too shallow).  In addition, the mean absolute error and root mean squared error scores were rather high, and the coefficient of determination was rather low.  However, these results will serve as a good baseline for future iterations of the model.
 
+## Iteration 2
 
 
