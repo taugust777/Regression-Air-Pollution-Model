@@ -1,8 +1,8 @@
 ## Overview
 
-The code in this model is part of a simple air pollution decision tree regressor model that was trained to better predict PM2.5 concentrations.  The data set used for this model is found in the "Datasets" folder in this repository.  
+The code in this model is part of a simple air pollution decision tree regressor model that was trained to better predict PM2.5 concentrations.  The dataset used for this model is found in the "Datasets" folder in this repository.  
 
-This repository contains the following python scripts:
+This repository contains the following Python scripts in the "Codes" folder:
 
 1. Air_Pollution1.py
 2. Air_Pollution2.py
@@ -14,7 +14,7 @@ This repository contains the following python scripts:
 Each of these files corresponds to a different iteration of the model.  In each iteration, certain features of the model are adjusted.
 
 The analysis is organized in the following manner:
-1. First look at the variables and run Exploratory Data Analysis (EDA)
+1. First, look at the variables and run Exploratory Data Analysis (EDA)
 2. Train the model:
    - Decision tree family (with five iterations)
      - Iteration 1: manual selection of hyperparameters
