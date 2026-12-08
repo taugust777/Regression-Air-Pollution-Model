@@ -92,5 +92,7 @@ Iteration 1 served as the baseline for the model.  In iteration 1, the hyperpara
 By using Grid Search to identify the best hyperparameters, there is noticeable improvement over iteration 1.  The Grid Search provided a max tree depth of 12 (compared to 4) in iteration 1, which allowed the model to isolate more specific weather combinations.  Furthermore, the model is now predicting higher concentration values (which, again, can be attributed to the hyperparameters).  There was also noticeable improvement in all three parameters.  The mean absolute error dropped (from 55.97 to 49.95) as well as the root mean squared error (from 78.54 to 78.30).  Also, the coefficient of determination showed improvement, jumping up to 0.34.  To further improve model performance (before applying any of the EDA results), a random forest can be utilized, which will combine multiple decision trees to create a stronger predictor.
 
 ## Iteration 3
+In iteration 2, there was noticeable improvement by using Grid Search to identify the best hyperparameters.  Iteration 3 will work to incorporate a random forest by combining multiple decision trees (creating an ensemble).  In the random forest, many decision trees will be trained.  It will work to decorrelate the trees by considering a random subset of features at each split.  It will then average the predictions of all the trees.  In this iteration, 200 trees will be trained.  The results for iteration 3 using the random forest are shown below:
+
 
 
