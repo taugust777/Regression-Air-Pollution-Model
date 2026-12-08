@@ -65,6 +65,9 @@ Furthermore, in the data itself, the “wind direction” variable was given in 
 
 With this resolved, Pearson correlation statistics are used to examine the correlative relationships between each feature and the target variable (PM2.5 concentration):
 
+![EDA Correlations](/Figures/EDA_Correlations.png)
+
+The figure above indicates that the dewpoint has the strongest correlation to the PM2.5 concentration, followed closely by the calm wind and SE wind directions.  Furthermore, the wind speed, NW wind direction, and temperature demonstrate strong negative correlations with respect to the PM2.5 concentration.  When running the model, both the exponential distribution and correlative features of the data itself will be taken into account.
 
 
 
