@@ -94,5 +94,9 @@ By using Grid Search to identify the best hyperparameters, there is noticeable i
 ## Iteration 3
 In iteration 2, there was noticeable improvement by using Grid Search to identify the best hyperparameters.  Iteration 3 will work to incorporate a random forest by combining multiple decision trees (creating an ensemble).  In the random forest, many decision trees will be trained.  It will work to decorrelate the trees by considering a random subset of features at each split.  It will then average the predictions of all the trees.  In this iteration, 200 trees will be trained.  The results for iteration 3 using the random forest are shown below:
 
+![Iteration 3 Score](/Figures/AP_Tree_Score_Iteration3.png)
 
+The model once again shows improvement in iteration 3 by incorporating a random forest with 200 trees.  Although the model still appears to be struggling with higher observed concentrations, the mean absolute error and root mean squared error continued to decrease from iteration 2.  Compared to iteration 2, the model is improving at predicting some of the lower observed concentration values.  The coefficient of determination also jumped to 0.38 in this iteration, indicating improvement.  The first three iterations have not incorporated any such results from the EDA.  By potentially incorporating some results from the EDA, further model improvement might be made.
+
+## Iteration 4
 
