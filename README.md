@@ -99,6 +99,12 @@ In iteration 2, there was noticeable improvement by using Grid Search to identif
 The model once again shows improvement in iteration 3 by incorporating a random forest with 200 trees.  Although the model still appears to be struggling with higher observed concentrations, the mean absolute error and root mean squared error continued to decrease from iteration 2.  Compared to iteration 2, the model is improving at predicting some of the lower observed concentration values.  The coefficient of determination also jumped to 0.38 in this iteration, indicating improvement.  The first three iterations have not incorporated any such results from the EDA.  By potentially incorporating some results from the EDA, further model improvement might be made.
 
 ## Iteration 4
-In iterations 1-3, the model did not incorporate any of the EDA results.  Iteration 3 showed good results while incorporating the random forest.  An issue still exists however with the higher observed concentrations values.  One such method to possibly improving this would be to account for the underlying distribution of the PM2.5 concentrations (its exponential distribution).  To do this, the target variable (PM2.5 concentrations) can be transformed by taking the log(1 + PM2.5 concentration).  This will help compress the right tail and stabilize the variance across low and high concentration regimes.  Applying all this provides the following iteration 4 results:
+In iterations 1-3, the model did not incorporate any of the EDA results.  Iteration 3 showed good results while incorporating the random forest.  An issue still exists, however, with the higher observed concentration values.  One such method to possibly improve this would be to account for the underlying distribution of the PM2.5 concentrations (its exponential distribution).  To do this, the target variable (PM2.5 concentrations) can be transformed by taking the log(1 + PM2.5 concentration).  This will help compress the right tail and stabilize the variance across low and high concentration regimes.  Applying all this provides the following iteration 4 results:
+
+![Iteration 4 Score](/Figures/AP_Tree_Score_Iteration4.png)
+
+The results here are surprising, as it seems applying the log method to account for the exponential distribution hurts the model performance and offers little improvement to higher concentration observations.  It appears that transforming each tree’s log mean back pulls the predictions downward, impacting overall model performance.  Therefore, the results from iteration 4 will not help improve model performance.  Other EDA characteristics may be able to be applied, however.
+
+## Iteration 5
 
 
