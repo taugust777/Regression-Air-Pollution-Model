@@ -1,6 +1,6 @@
 ## Overview
 
-The code in this model is part of a simple air pollution decision tree regressor model that was trained to better predict PM2.5 concentrations.  The dataset used for this model is found in the "Datasets" folder in this repository.  
+The code in this repository is part of a simple air pollution decision tree regressor model that was trained to better predict PM2.5 concentrations.  The dataset used for this model is found in the "Datasets" folder in this repository.  
 
 This repository contains the following Python scripts in the "Codes" folder:
 
