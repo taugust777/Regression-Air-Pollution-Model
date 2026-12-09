@@ -106,5 +106,7 @@ In iterations 1-3, the model did not incorporate any of the EDA results.  Iterat
 The results here are surprising, as it seems applying the log method to account for the exponential distribution hurts the model performance and offers little improvement to higher concentration observations.  It appears that transforming each tree’s log mean back pulls the predictions downward, impacting overall model performance.  Therefore, the results from iteration 4 will not help improve model performance.  Other EDA characteristics may be able to be applied, however.
 
 ## Iteration 5
+Iteration 4 demonstrated that accounting for the underlying exponential distribution did not seem to help the model's prediction of the PM2.5 concentrations.  Other EDA analyses can be applied, however.  In iteration 5, non-numeric variables will be added back into the analysis, specifically the date column that was dropped previously.  Doing this will allow for a time element to be incorporated into the model’s prediction.  This will build off of iteration 3.  In addition, instead of randomly splitting the test and training data 80-20 like previously, this iteration will split the test and training data by year (now that there is a year component).  The rationale for this is that the random split would allow the model to look at future hour values or even day and month values to make its prediction.  This would not be possible in real-time forecasting.  Upon adding the non-numeric columns to the data, the correlations demonstrate:
+
 
 
