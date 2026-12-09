@@ -112,6 +112,14 @@ Iteration 4 demonstrated that accounting for the underlying exponential distribu
 
 These results indicate that only the day and year columns appear to have a positive correlation with the PM2.5 concentrations, while the month and hour columns are negatively correlated.  Training the model results in:
 
+![Iteration 5 Score](/Figures/AP_Tree_Score_Iteration5.png)
+
+Significant improvement is seen here in this iteration compared to previous iterations.  The model still appears to be struggling with the higher observed concentrations.  However, the coefficient of determination has jumped to 0.47 (up from 0.38 in iteration 3).  In addition, the mean absolute error and root mean squared error also dropped.  These results indicate that incorporating time elements into the model allows it to identify further patterns (such as time-of-day and year patterns) and allows it to make much better predictions than based solely on the weather variables themselves.  To further improve the model, it would be worth considering running another Grid Search test.  The random forest was incorporated; however, the single decision tree hyperparameters were still utilized.  It might be worth investigating whether the random forest would need different hyperparameter values to create predictions.
+
+## Future Ideas
+1. Employ feature engineering to obtain stronger correlations among the variables in the dataset
+2. Perform a Grid Search on the random forest to discern if better hyperparameters are required for the random forest
+3. Consider a Support Vector Regression (SVR) or a Neural Network model for this dataset.  Compare whether results differ among the models
 
 
 
